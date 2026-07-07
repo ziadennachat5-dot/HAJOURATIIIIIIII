@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Infinity Story — For My Hajar 🌸</title>
+  <meta name="description" content="A magical, romantic digital love letter crafted for Hajar — celebrating every moment of our infinity story." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ CANVAS PARTICLES ═══════════════ -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ═══════════════ FLOATING PETALS ═══════════════ -->
+  <div class="petals-container" id="petalsContainer"></div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav-bar" id="navbar">
+    <div class="nav-logo">✦ Hajar ✦</div>
+    <ul class="nav-links">
+      <li><a href="#beginning">Our Beginning</a></li>
+      <li><a href="#memories">Memories</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#love">Love</a></li>
+    </ul>
+    <div class="nav-heart">🌸</div>
+  </nav>
+
+  <!-- ═══════════════ MAIN LAYOUT ═══════════════ -->
+  <main class="main-layout">
+
+    <!-- ══════ LEFT SECTION ══════ -->
+    <section class="left-section" id="beginning">
+
+      <!-- Infinity Hero -->
+      <div class="hero-container">
+        <div class="infinity-wrapper">
+          <svg class="infinity-svg" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="infinityGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#f9a8d4;stop-opacity:1" />
+                <stop offset="30%" style="stop-color:#c084fc;stop-opacity:1" />
+                <stop offset="60%" style="stop-color:#93c5fd;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#fda4af;stop-opacity:1" />
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                <feMerge>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="6" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Outer glow path -->
+            <path class="infinity-outer-glow" d="M75,75 C75,40 120,20 150,75 C180,130 225,110 225,75 C225,40 180,20 150,75 C120,130 75,110 75,75 Z" fill="none" stroke="url(#infinityGrad)" stroke-width="18" filter="url(#softGlow)" opacity="0.4"/>
+            <!-- Main infinity path -->
+            <path class="infinity-main" d="M75,75 C75,40 120,20 150,75 C180,130 225,110 225,75 C225,40 180,20 150,75 C120,130 75,110 75,75 Z" fill="none" stroke="url(#infinityGrad)" stroke-width="6" filter="url(#glow)" stroke-linecap="round"/>
+            <!-- Animated dot traveling the infinity -->
+            <circle class="infinity-dot" cx="0" cy="0" r="5" fill="white" filter="url(#glow)">
+              <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                <mpath href="#infinityPath"/>
+              </animateMotion>
+            </circle>
+            <path id="infinityPath" d="M75,75 C75,40 120,20 150,75 C180,130 225,110 225,75 C225,40 180,20 150,75 C120,130 75,110 75,75 Z" fill="none" stroke="none"/>
+            <!-- Star sparkles around infinity -->
+            <g class="sparkle-group">
+              <text x="55" y="50" class="sparkle-star" style="--delay:0s">✦</text>
+              <text x="240" y="50" class="sparkle-star" style="--delay:0.4s">✧</text>
+              <text x="140" y="25" class="sparkle-star" style="--delay:0.8s">✦</text>
+              <text x="55" y="110" class="sparkle-star" style="--delay:1.2s">✧</text>
+              <text x="240" y="110" class="sparkle-star" style="--delay:1.6s">✦</text>
+              <text x="148" y="140" class="sparkle-star" style="--delay:2s">✧</text>
+            </g>
+          </svg>
+
+          <!-- Floral decorations around infinity -->
+          <div class="floral-left">🌸</div>
+          <div class="floral-right">🌸</div>
+          <div class="floral-top-left">🌼</div>
+          <div class="floral-top-right">🌼</div>
+        </div>
+
+        <h1 class="main-title">
+          <span class="title-our">OUR</span>
+          <span class="title-infinity">INFINITY</span>
+          <span class="title-story">STORY</span>
+        </h1>
+        <p class="hero-subtitle">Every heartbeat, every whisper, every stolen glance — woven into eternity.</p>
+      </div>
+
+      <!-- 4-Photo Bento Grid -->
+      <div class="gallery-section" id="gallery">
+        <div class="gallery-header">
+          <div class="gallery-vine-left">🌿</div>
+          <h2 class="gallery-title">Her Light, Her Grace</h2>
+          <div class="gallery-vine-right">🌿</div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1 -->
+          <div class="photo-card photo-card-1" data-index="1">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="1.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">🌸</div>
+                <p class="overlay-text">She is my sunshine</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="photo-card photo-card-2" data-index="2">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="2.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">💫</div>
+                <p class="overlay-text">My forever muse</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="photo-card photo-card-3" data-index="3">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="3.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">🌺</div>
+                <p class="overlay-text">My everything</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="photo-card photo-card-4" data-index="4">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="4.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">✨</div>
+                <p class="overlay-text">My heart's home</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+        </div>
+
+        <!-- Extra photos row -->
+        <div class="bento-grid-extra">
+          <div class="photo-card photo-card-5" data-index="5">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="5.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">🌷</div>
+                <p class="overlay-text">My beautiful soul</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+
+          <div class="photo-card photo-card-6 card-wide" data-index="6">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="6.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">💖</div>
+                <p class="overlay-text">My world, my joy</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+
+          <div class="photo-card photo-card-7" data-index="7">
+            <div class="card-floral-accent top-left">✿</div>
+            <div class="card-floral-accent top-right">✿</div>
+            <div class="photo-wrapper">
+              <img src="7.jpeg" alt="My Hajar" loading="lazy" />
+              <div class="photo-overlay">
+                <div class="overlay-heart">🌸</div>
+                <p class="overlay-text">My gentle rose</p>
+              </div>
+            </div>
+            <div class="card-label">MY HAJAR</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flowers Footer -->
+      <div class="flowers-footer" id="love">
+        <div class="flowers-bg-glow"></div>
+        <div class="flowers-row">
+          <span class="flower-item" style="--i:1; font-size:2.5rem;">🌸</span>
+          <span class="flower-item" style="--i:2; font-size:1.8rem;">🌼</span>
+          <span class="flower-item" style="--i:3; font-size:3rem;">🌺</span>
+          <span class="flower-item" style="--i:4; font-size:2rem;">🌷</span>
+          <span class="flower-item" style="--i:5; font-size:2.8rem;">💐</span>
+          <span class="flower-item" style="--i:6; font-size:2rem;">🌼</span>
+          <span class="flower-item" style="--i:7; font-size:2.5rem;">🌸</span>
+          <span class="flower-item" style="--i:8; font-size:1.8rem;">🌺</span>
+          <span class="flower-item" style="--i:9; font-size:3rem;">🌷</span>
+        </div>
+        <p class="flowers-caption">Her Love: A Garden in Full Bloom 🌿</p>
+        <div class="leaf-row">
+          <span style="--i:1">🍃</span>
+          <span style="--i:2">🌿</span>
+          <span style="--i:3">🍃</span>
+          <span style="--i:4">🌿</span>
+          <span style="--i:5">🍃</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ══════ RIGHT SECTION: TIMELINE ══════ -->
+    <aside class="right-section" id="memories">
+      <div class="timeline-glass-card">
+        <div class="timeline-header">
+          <div class="timeline-rose">🌹</div>
+          <h2 class="timeline-title">Our Story</h2>
+          <p class="timeline-subtitle">Every chapter, every breath</p>
+          <div class="timeline-divider"></div>
+        </div>
+
+        <div class="timeline-scroll">
+
+          <!-- Milestone 1 -->
+          <div class="milestone" id="milestone-1">
+            <div class="milestone-icon-wrap">
+              <div class="milestone-icon-ring"></div>
+              <span class="milestone-icon">🌸</span>
+            </div>
+            <div class="milestone-connector"></div>
+            <div class="milestone-content">
+              <div class="milestone-tag">Chapter I</div>
+              <h3 class="milestone-heading">The Day We TALKED </h3>
+              <p class="milestone-date">✦ Our Beginning ✦</p>
+              <p class="milestone-text">
+                The universe conspired in the most beautiful way the day our paths crossed. 
+                One moment, one smile, one heartbeat that changed everything. 
+                I knew you were something rare — a spark of magic I had been waiting for 
+                without even knowing it. 💫
+              </p>
+              <div class="milestone-flowers">🌸 🌼 🌺</div>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="milestone" id="milestone-2">
+            <div class="milestone-icon-wrap">
+              <div class="milestone-icon-ring"></div>
+              <span class="milestone-icon">💖</span>
+            </div>
+            <div class="milestone-connector"></div>
+            <div class="milestone-content">
+              <div class="milestone-tag">Chapter II</div>
+              <h3 class="milestone-heading">When I Fell For You</h3>
+              <p class="milestone-date">✦ The Beautiful Fall ✦</p>
+              <p class="milestone-text">
+                Falling for you was the easiest thing I have ever done. 
+                Every laugh, every late-night conversation, every quiet moment beside you 
+                wove itself into the fabric of my heart. 
+                You became my favorite place to be. 🌷
+              </p>
+              <div class="milestone-flowers">💕 🌷 ✨</div>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="milestone" id="milestone-3">
+            <div class="milestone-icon-wrap">
+              <div class="milestone-icon-ring"></div>
+              <span class="milestone-icon">🌹</span>
+            </div>
+            <div class="milestone-connector last"></div>
+            <div class="milestone-content">
+              <div class="milestone-tag">Chapter III</div>
+              <h3 class="milestone-heading">Forever Starts Now</h3>
+              <p class="milestone-date">✦ Infinity ✦</p>
+              <p class="milestone-text">
+                This is not just a moment — it is the beginning of forever. 
+                With you, every sunrise is more golden, every night more peaceful. 
+                You are my home, my adventure, my greatest love story. 
+                And this is only Chapter Three. 🌹∞
+              </p>
+              <div class="milestone-flowers">🌹 💫 🌿</div>
+            </div>
+          </div>
+
+          <!-- Love Quote -->
+          <div class="love-quote-card">
+            <div class="quote-glow"></div>
+            <div class="quote-mark">"</div>
+            <p class="quote-text">
+              In all the world, there is no heart for me like yours. 
+              In all the world, there is no love for you like mine.
+            </p>
+            <p class="quote-author">— Maya Angelou</p>
+            <div class="quote-flowers">🌸 🌺 🌸</div>
+          </div>
+
+          <!-- Floating Heart Counter -->
+          <div class="heart-counter">
+            <div class="counter-glow"></div>
+            <div class="counter-hearts">
+              <span class="beating-heart">💖</span>
+            </div>
+            <p class="counter-label">Heartbeats for you</p>
+            <div class="counter-number" id="heartCounter">∞</div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- ═══════════════ LIGHTBOX ═══════════════ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-container">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev">❮</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Hajar" />
+      <button class="lightbox-next" id="lightboxNext">❯</button>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ SCROLL TO TOP ═══════════════ -->
+  <button class="scroll-top" id="scrollTop" title="Back to top">🌸</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
